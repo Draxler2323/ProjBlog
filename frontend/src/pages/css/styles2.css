@@ -1,0 +1,104 @@
+
+@media screen and (max-width:733px) {
+    .container, .navbar {
+      
+        flex-direction:column;
+    }
+}
+@media screen and (max-width:412px) {
+    .container, .navbar {
+      
+        flex-direction:column;
+    }
+}
+*{
+    box-sizing: border-box;
+}
+
+
+.section{
+  
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
+}
+header {
+    padding: 50px;
+    text-align: center;
+    background-color: #1d8b75;
+    color: #ffef14;
+    height: 100%;
+     
+}
+footer{
+    padding: 30px;
+    text-align: center;
+    background-color: #03507b;
+    color: white;
+}
+.container{
+ max-width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    /*  */
+}
+.navbar{
+    display:block;
+    background-color: #03507b;
+    
+    padding: 30px;
+    
+}
+.navbar a{
+    color: white;
+    padding: 40px;
+    text-decoration: none;
+    align-items: center;
+    text-align: center;
+}
+
+/* Change color on hover */
+.navbar a:hover {
+    background-color: #ddd;
+    color: black;
+}
+/* Sidebar/left column */
+.side {
+ 
+    flex:30%;
+    background-color: #f1f1f1;
+    padding: 20px;
+}
+/* Main column */
+.main {
+    flex: 70%;
+    background-color: white;
+    padding: 20px;
+
+}
+.fakeimage {
+    /* width: 100%; */
+    padding: 20px;
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color: #f1f1f1;
+    
+  }
+  
+  li a  {
+    display: block;
+    color: black;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-bottom: 1px solid #555555;
+  }
+  
+  /* Change the link and background color on hover */
+  li a:hover {
+    background-color: #555555;
+    color: white;
+  }
