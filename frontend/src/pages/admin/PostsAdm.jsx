@@ -76,7 +76,7 @@ function PostsAdm() {
                     <form>
                       
                         <div className="form-group mb-4">
-                            <label htmlFor="titre">Poste Cat</label>
+                            <label htmlFor="cat_id">Poste Cat</label>
                             <select name="cat_id"  className="form-control"
                             onChange={handelChange} >
                             <option value="">Selectionnez</option>
@@ -102,7 +102,7 @@ function PostsAdm() {
 
                         </div>
                         <div className="form-group mb-4">
-                            <label htmlFor="titre">Poste contenu</label>
+                            <label htmlFor="contenu">Poste contenu</label>
                            
                             <textarea  className="form-control"
                                 name="contenu"
